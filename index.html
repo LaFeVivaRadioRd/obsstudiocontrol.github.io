@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Política de Privacidad | Obs Studio Control</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <style>
+    /* === Estilos personalizados para Obs Studio Control === */
+    :root {
+      --bg: #121212;
+      --card: #1e1e1e;
+      --text: #e0e0e0;
+      --text-light: #b0b0b0;
+      --accent: #4fc3f7;
+      --shadow-light: #2a2a2a;
+      --shadow-dark: #0a0a0a;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .container {
+      max-width: 700px;
+      width: 100%;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 28px;
+      padding: 2.5rem;
+      margin-bottom: 2.5rem;
+      box-shadow:
+        14px 14px 28px var(--shadow-dark),
+        -14px -14px 28px var(--shadow-light);
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    h1 {
+      font-weight: 700;
+      font-size: 2.2rem;
+      margin-bottom: 0.5rem;
+      color: var(--text);
+    }
+
+    .subtitle {
+      font-size: 1rem;
+      color: var(--text-light);
+      font-weight: 500;
+      margin-bottom: 1.5rem;
+    }
+
+    .intro {
+      font-weight: 300;
+      font-size: 1.05rem;
+      margin-bottom: 2rem;
+      color: var(--text-light);
+    }
+
+    h2 {
+      font-weight: 600;
+      font-size: 1.35rem;
+      margin: 1.8rem 0 1rem;
+      color: var(--text);
+      position: relative;
+    }
+
+    h2:before {
+      content: '';
+      display: inline-block;
+      width: 6px;
+      height: 1.2em;
+      background: var(--accent);
+      border-radius: 3px;
+      margin-right: 12px;
+      vertical-align: middle;
+    }
+
+    p {
+      margin-bottom: 1.2rem;
+      font-weight: 400;
+      color: var(--text);
+    }
+
+    .contact {
+      background: var(--card);
+      border-radius: 22px;
+      padding: 1.8rem;
+      margin-top: 2rem;
+      box-shadow:
+        10px 10px 20px var(--shadow-dark),
+        -10px -10px 20px var(--shadow-light);
+    }
+
+    .contact h3 {
+      font-weight: 600;
+      margin-bottom: 1rem;
+      font-size: 1.25rem;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      color: var(--text-light);
+      font-weight: 500;
+    }
+
+    .contact-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .contact-link:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.95rem;
+      color: var(--text-light);
+      margin-top: auto;
+      padding-top: 1.5rem;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 1.8rem;
+      }
+      h1 {
+        font-size: 1.8rem;
+      }
+      h2 {
+        font-size: 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <header>
+        <h1>Política de Privacidad</h1>
+        <div class="subtitle">Obs Studio Control | Última actualización: 19 de Enero de 2026</div>
+      </header>
+
+      <p class="intro">
+        En <strong>Obs Studio Control</strong>, desarrollada por <strong>LuBuDesign</strong>, respetamos tu privacidad y nos comprometemos a proteger cualquier información que puedas proporcionar al utilizar nuestra aplicación. Esta política explica cómo manejamos los datos en relación con el control remoto de OBS Studio.
+      </p>
+
+      <h2>1. Información que recopilamos</h2>
+      <p>
+        <strong>Obs Studio Control</strong> se conecta localmente a tu instancia de OBS Studio mediante la API WebSocket. No recopilamos ni almacenamos información personal identificable. La aplicación no accede a tus archivos, micrófono, cámara ni ubicación, a menos que tú configures explícitamente dichos permisos en OBS.
+      </p>
+
+      <h2>2. Uso de la información</h2>
+      <p>
+        La única comunicación que realiza la app es con tu servidor local de OBS (normalmente en <code>localhost</code>). No enviamos ni transmitimos datos a servidores externos. Toda la funcionalidad ocurre en tu dispositivo o red local.
+      </p>
+
+      <h2>3. Terceros</h2>
+      <p>
+        No compartimos tus datos con terceros. Si utilizas servicios externos de streaming (como YouTube o Twitch) a través de OBS, esos servicios tienen sus propias políticas de privacidad, fuera del alcance de esta aplicación.
+      </p>
+
+      <h2>4. Seguridad</h2>
+      <p>
+        Dado que la app opera principalmente en entornos locales, no almacenamos contraseñas ni credenciales. Recomendamos usar conexiones seguras (como redes privadas o túneles cifrados) si accedes remotamente a OBS.
+      </p>
+
+      <h2>5. Cambios en nuestra política de privacidad</h2>
+      <p>
+        Podemos actualizar esta política ocasionalmente. Cualquier cambio relevante será publicado en esta página con una nueva fecha de actualización.
+      </p>
+
+      <h2>6. Contacto</h2>
+      <div class="contact">
+        <h3>¿Tienes preguntas?</h3>
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:luisbuenotutoriales@gmail.com" class="contact-link">luisbuenotutoriales@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <i class="fab fa-whatsapp"></i>
+            <a
+              href="https://wa.me/522361079311?text=Hola,%20tengo%20una%20pregunta%20sobre%20Obs%20Studio%20Control."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-link"
+            >
+              +52 236 107 9311
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      &copy; 2026 Obs Studio Control | Desarrollado por LuBuDesign
+    </footer>
+  </div>
+</body>
+</html>
